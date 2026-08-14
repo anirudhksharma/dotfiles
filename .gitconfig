@@ -1,0 +1,13 @@
+[user]
+	name = anirudhksharma
+	email = anirudhksharma02@gmail.com
+[core]
+	editor = nvim
+[credential "https://github.com"]
+	helper = 
+	helper = !/home/ani/.local/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/home/ani/.local/bin/gh auth git-credential
+[init]
+	defaultBranch = main
